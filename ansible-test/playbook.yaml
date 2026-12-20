@@ -1,0 +1,12 @@
+---
+- name: Test Ansible locally
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+  - name: Create a demonstration file
+    ansible.builtin.copy:
+      content: "Ansible is working successfully!\n"
+      dest: "{{ playbook_dir }}/ansible-demo.txt"
+      mode: '0644'

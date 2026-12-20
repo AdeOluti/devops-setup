@@ -1,0 +1,27 @@
+
+#Terraform files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+
+# Generated demontration files
+terraform-test/devops-demo.txt
+ansible-test/ansible-demo.txt
+
+# Sensitive configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Local verification evidence
+evidence/

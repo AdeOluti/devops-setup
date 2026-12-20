@@ -208,3 +208,58 @@ AWS CLI, Azure CLI, NVM, Node.js, npm and jq were successfully installed and ver
 Live AWS and Azure resource operations were not tested because cloud authentication was not configured.
 
 Status: Completed.
+Task 7 – Infrastructure as Code and Configuration Management
+Installation and Configuration
+Installed Terraform using HashiCorp's official signed APT repository.
+
+Installed Ansible, pip and Python virtual environment support using APT.
+
+Verified all installed tool versions.
+
+Terraform Testing
+Created a Terraform configuration using the HashiCorp local provider.
+
+Successfully initialised, formatted and validated the configuration.
+
+Previewed infrastructure changes using terraform plan.
+
+Created a local demonstration file using terraform apply.
+
+Verified the generated file and Terraform state.
+
+Successfully removed the test resource using terraform destroy.
+
+Ansible Testing
+Successfully tested local connectivity using the Ansible ping module.
+
+Created and validated a YAML playbook.
+
+Executed the playbook to automate file creation.
+
+Demonstrated idempotency by executing the playbook again without unnecessary changes.
+
+Troubleshooting
+Ansible YAML indentation error: Resolved by recreating the playbook with the correct indentation and performing a syntax check.
+
+Permission denied error: Confirmed that the .gitignore file was writable and successfully edited it using Visual Studio Code. The original cause was not established.
+
+Security and Best Practices
+Used official and signed package repositories.
+
+Configured .gitignore to exclude Terraform state files, provider binaries, credentials and temporary files.
+
+Retained the Terraform dependency lock file for consistent provider versions.
+
+Tested Terraform and Ansible locally without incurring cloud charges.
+
+Reviewed proposed infrastructure changes before applying them.
+
+Evidence
+Captured Terraform and Ansible verification screenshots.
+
+Saved version checks and functional test results in evidence/task7-verification.txt.
+
+Outcome
+Terraform and Ansible were successfully installed, configured and tested within the Ubuntu WSL2 environment.
+
+Status: Completed.
