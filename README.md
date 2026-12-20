@@ -263,3 +263,54 @@ Outcome
 Terraform and Ansible were successfully installed, configured and tested within the Ubuntu WSL2 environment.
 
 Status: Completed.
+Task 8 – Final Verification and Security
+Environment Verification
+Successfully verified all installed DevOps tools and their versions.
+
+Confirmed Bash shell configuration, PATH and tool installation locations.
+
+Verified Node.js and NVM environment configuration.
+
+Saved consolidated verification reports.
+
+Security Checks
+Checked Ubuntu package updates.
+
+Verified GitHub authentication.
+
+Configured .gitignore to exclude sensitive and unnecessary files.
+
+Checked tracked files for potentially sensitive filenames.
+
+Verified Docker access without using sudo.
+
+Confirmed Git repository status.
+
+Kubernetes Verification
+Successfully started the Minikube cluster using Docker.
+
+Confirmed that the Kubernetes node was in Ready status.
+
+Verified the cluster components and system pods.
+
+Captured screenshot evidence of the running Kubernetes node.
+
+Package Managers and Installation Methods
+Package manager or method	Purpose
+APT	Ubuntu packages, Git, Ansible, Terraform, Azure CLI, jq and pip
+NVM	Node.js version management
+npm	Node.js package management
+pip	Python package management
+Docker	Container image management
+Helm	Kubernetes application package management
+Official binaries and installers	kubectl, Minikube and AWS CLI
+VS Code Marketplace	WSL and GitHub Copilot extensions
+Limitations
+AWS and Azure CLI installations were verified locally without deploying cloud resources. Git security checks were limited to basic filename and configuration checks rather than a comprehensive security audit.
+
+Final Project Outcome
+Successfully established a functional DevOps development environment on Windows 11 using Ubuntu WSL2. The environment supports version control, AI-assisted development, containerisation, Kubernetes orchestration, cloud command-line tools, infrastructure as code and configuration management.
+
+All eight technical tasks have been completed, with supporting documentation and verification evidence.
+
+Technical implementation status: Completed.
