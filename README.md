@@ -96,3 +96,115 @@ Outcome
 Docker and Docker Compose were successfully installed, configured and tested within the WSL2 environment.
 
 Status: Completed.
+Task 5 – Kubernetes, Minikube, kubectl and Helm
+Installation and Configuration
+Installed kubectl and Minikube using their official Linux AMD64 binaries.
+
+Verified downloaded binaries using SHA256 checksums.
+
+Configured Minikube to use Docker as its driver.
+
+Allocated two CPUs and 4 GB RAM to the Kubernetes cluster.
+
+Installed Helm using the official installation script.
+
+Testing and Verification
+Successfully started a local Kubernetes cluster.
+
+Confirmed the Kubernetes node status was Ready.
+
+Verified Kubernetes system pods and cluster information.
+
+Created and deployed an Nginx application.
+
+Exposed the application using a ClusterIP service.
+
+Successfully accessed the application through local port forwarding.
+
+Created, validated and installed a sample Helm chart.
+
+Confirmed the Helm release was successfully deployed.
+
+Evidence
+Captured the mandatory screenshot of the running Kubernetes node.
+
+Captured screenshots of the Nginx deployment and Helm release.
+
+Saved version checks and verification results in evidence/task5-verification.txt.
+
+Security and Best Practices
+Verified installation files using checksums where applicable.
+
+Reviewed the Helm installation script before execution.
+
+Restricted application access through local port forwarding.
+
+Removed test applications after successful verification.
+
+Stopped Minikube to conserve system resources without deleting the cluster.
+
+Troubleshooting
+No unresolved installation or configuration issues were reported during this task.
+
+Outcome
+Kubernetes, Minikube, kubectl and Helm were successfully installed, configured and tested within the Ubuntu WSL2 environment.
+
+Status: Completed.
+ask 6 – Cloud CLI and Development Tools
+Installation and Configuration
+Installed AWS CLI version 2 using the official Linux installation package.
+
+Installed Azure CLI using the official Microsoft installation script.
+
+Installed Node Version Manager (NVM).
+
+Installed the Long-Term Support (LTS) version of Node.js and npm using NVM.
+
+Installed jq using the Ubuntu APT package manager.
+
+Reloaded the Bash configuration file to enable NVM.
+
+Package Management
+Tool	Installation method
+AWS CLI	Official AWS ZIP package
+Azure CLI	Microsoft installation script and APT
+NVM	Official installation script
+Node.js and npm	NVM
+jq	APT package manager
+Testing and Verification
+Successfully verified all installed tool versions.
+
+Tested AWS CLI configuration.
+
+Verified Azure CLI version information.
+
+Successfully executed JavaScript using Node.js.
+
+Confirmed npm registry connectivity.
+
+Successfully processed and extracted JSON data using jq.
+
+Saved verification evidence in evidence/task6-verification.txt.
+
+Security and Best Practices
+Downloaded installation packages from official sources.
+
+Reviewed installation scripts before execution.
+
+Avoided unnecessary administrator privileges when installing Node.js.
+
+Excluded cloud credentials from verification evidence.
+
+Avoided creating chargeable cloud resources.
+
+Removed temporary installation files.
+
+Troubleshooting
+No unresolved installation or configuration issues were reported during this task.
+
+Outcome
+AWS CLI, Azure CLI, NVM, Node.js, npm and jq were successfully installed and verified within the Ubuntu WSL2 environment.
+
+Live AWS and Azure resource operations were not tested because cloud authentication was not configured.
+
+Status: Completed.
