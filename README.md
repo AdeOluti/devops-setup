@@ -314,3 +314,27 @@ Successfully established a functional DevOps development environment on Windows 
 All eight technical tasks have been completed, with supporting documentation and verification evidence.
 
 Technical implementation status: Completed.
+Additional Verification Evidence – Assessment Feedback
+Following the assessment feedback, I have provided additional verification evidence to demonstrate the successful installation and configuration of my DevOps environment.
+
+Assessment requirement	Screenshot evidence
+VS Code installation	Installation evidence
+VS Code version	Version verification
+GitHub logged-in profile	GitHub profile
+GitHub CLI authentication	Authentication evidence
+AWS logged-in account	AWS profile
+AWS CLI installation	AWS CLI version
+Azure CLI installation	Azure CLI version
+Git commit history	Commit history
+Improvements Following Assessment Feedback
+Provided additional evidence of Visual Studio Code installation.
+
+Demonstrated successful access to GitHub, and AWS accounts.
+
+Provided AWS CLI and Azure CLI version verification screenshots.
+
+Provided evidence of organised Git commit history with meaningful commit messages.
+
+Maintained a structured repository with clear documentation and accessible screenshot evidence.
+
+Cloud account access and local CLI installation have been demonstrated without deploying chargeable cloud resources.
